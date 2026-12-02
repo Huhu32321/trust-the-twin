@@ -1,0 +1,193 @@
+{
+ "regions": [
+  {
+   "id": "arch",
+   "name": "the stone arch and gate itself",
+   "points": 22557,
+   "centre": [
+    -0.14000000059604645,
+    1.059999942779541,
+    -0.12999999523162842
+   ],
+   "track_mean": 6.85,
+   "photos_median": 110,
+   "weak_share": 0.023,
+   "error_median_px": 0.578,
+   "heldout_views": [
+    "IMG_6664.JPG",
+    "IMG_6665.JPG",
+    "IMG_6674.JPG",
+    "IMG_6683.JPG",
+    "IMG_6694.JPG",
+    "IMG_6703.JPG",
+    "IMG_6714.JPG",
+    "IMG_6724.JPG",
+    "IMG_6735.JPG",
+    "IMG_6736.JPG",
+    "IMG_6745.JPG",
+    "IMG_6756.JPG",
+    "IMG_6768.JPG",
+    "IMG_6778.JPG",
+    "IMG_6787.JPG",
+    "IMG_6796.JPG",
+    "IMG_6820.JPG"
+   ],
+   "heldout_psnr_mean": 22.51
+  },
+  {
+   "id": "front",
+   "name": "the paved area in front of the arch (the side of the default view)",
+   "points": 2055,
+   "centre": [
+    0.30000001192092896,
+    -0.23000000417232513,
+    2.8299999237060547
+   ],
+   "track_mean": 4.32,
+   "photos_median": 63,
+   "weak_share": 0.031,
+   "error_median_px": 0.636,
+   "heldout_views": [
+    "IMG_6664.JPG",
+    "IMG_6674.JPG",
+    "IMG_6683.JPG",
+    "IMG_6714.JPG",
+    "IMG_6724.JPG",
+    "IMG_6756.JPG",
+    "IMG_6768.JPG",
+    "IMG_6820.JPG"
+   ],
+   "heldout_psnr_mean": 23.24
+  },
+  {
+   "id": "back",
+   "name": "the area behind the arch",
+   "points": 3176,
+   "centre": [
+    -0.18000000715255737,
+    -0.15000000596046448,
+    -2.490000009536743
+   ],
+   "track_mean": 4.48,
+   "photos_median": 65,
+   "weak_share": 0.035,
+   "error_median_px": 0.628,
+   "heldout_views": [
+    "IMG_6694.JPG",
+    "IMG_6703.JPG",
+    "IMG_6735.JPG",
+    "IMG_6736.JPG",
+    "IMG_6745.JPG",
+    "IMG_6778.JPG",
+    "IMG_6787.JPG"
+   ],
+   "heldout_psnr_mean": 21.27
+  },
+  {
+   "id": "left",
+   "name": "the left side of the arch (as seen from the default view)",
+   "points": 3979,
+   "centre": [
+    -2.359999895095825,
+    0.009999999776482582,
+    0.5299999713897705
+   ],
+   "track_mean": 5.18,
+   "photos_median": 68,
+   "weak_share": 0.056,
+   "error_median_px": 0.752,
+   "heldout_views": [
+    "IMG_6664.JPG",
+    "IMG_6665.JPG",
+    "IMG_6674.JPG",
+    "IMG_6683.JPG",
+    "IMG_6694.JPG",
+    "IMG_6703.JPG",
+    "IMG_6735.JPG",
+    "IMG_6736.JPG",
+    "IMG_6768.JPG",
+    "IMG_6796.JPG"
+   ],
+   "heldout_psnr_mean": 22.22
+  },
+  {
+   "id": "right",
+   "name": "the right side of the arch",
+   "points": 2756,
+   "centre": [
+    2.259999990463257,
+    0.019999999552965164,
+    -0.2800000011920929
+   ],
+   "track_mean": 4.83,
+   "photos_median": 74,
+   "weak_share": 0.079,
+   "error_median_px": 0.876,
+   "heldout_views": [
+    "IMG_6664.JPG",
+    "IMG_6665.JPG",
+    "IMG_6674.JPG",
+    "IMG_6703.JPG",
+    "IMG_6714.JPG",
+    "IMG_6745.JPG",
+    "IMG_6756.JPG",
+    "IMG_6778.JPG"
+   ],
+   "heldout_psnr_mean": 22.06
+  },
+  {
+   "id": "surroundings",
+   "name": "the surroundings more than 6.5 m away (railings, street, buildings)",
+   "points": 2314,
+   "centre": [
+    -0.8100000023841858,
+    0.15000000596046448,
+    5.619999885559082
+   ],
+   "track_mean": 4.86,
+   "photos_median": 36,
+   "weak_share": 0.038,
+   "error_median_px": 0.72,
+   "heldout_views": [
+    "IMG_6674.JPG",
+    "IMG_6683.JPG",
+    "IMG_6724.JPG",
+    "IMG_6820.JPG"
+   ],
+   "heldout_psnr_mean": 24.91
+  },
+  {
+   "id": "canopy",
+   "name": "the tree canopy and everything above 3 m",
+   "points": 917,
+   "centre": [
+    -0.05000000074505806,
+    3.2899999618530273,
+    -0.25999999046325684
+   ],
+   "track_mean": 5.04,
+   "photos_median": 42,
+   "weak_share": 0.134,
+   "error_median_px": 0.956,
+   "heldout_views": [
+    "IMG_6664.JPG",
+    "IMG_6665.JPG",
+    "IMG_6674.JPG",
+    "IMG_6683.JPG",
+    "IMG_6694.JPG",
+    "IMG_6703.JPG",
+    "IMG_6714.JPG",
+    "IMG_6724.JPG",
+    "IMG_6735.JPG",
+    "IMG_6736.JPG",
+    "IMG_6745.JPG",
+    "IMG_6756.JPG",
+    "IMG_6768.JPG",
+    "IMG_6778.JPG",
+    "IMG_6787.JPG"
+   ],
+   "heldout_psnr_mean": 21.97
+  }
+ ],
+ "note": "track = number of photos a sparse point was matched in (mean); photos = training photos whose view contains the point (median); weak = track below 3; error = reprojection error in pixels; held-out PSNR from the splat stage."
+}

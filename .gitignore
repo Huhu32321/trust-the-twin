@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+eval/out/
+eval/**/out/
+# raw proxy recordings (the page replays its own semantic recordings in public/replay)
+recordings/
+eval/recordings/
+# raw playtest logs before de-identification (tools/deidentify.py writes public/sessions/)
+playtests-raw/
+eval/run*.log
+public/scene/*.splat.tmp
+eval/pilot/out/
+eval/pilot/rec/

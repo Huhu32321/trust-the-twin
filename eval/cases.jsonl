@@ -1,0 +1,12 @@
+{"id":"q01","question":"Where should I take more photos first?","gold":["canopy"],"rule":"overall worst: worst share of weakly matched points and worst reprojection error"}
+{"id":"q02","question":"Which part of the scene was photographed from the fewest viewpoints?","gold":["surroundings"],"rule":"lowest photos_median"}
+{"id":"q03","question":"Where is the geometry least consistent with the photos?","gold":["canopy"],"rule":"highest error_median_px"}
+{"id":"q04","question":"Which area looks worst in the held-out test photos?","gold":["back"],"rule":"lowest heldout_psnr_mean"}
+{"id":"q05","question":"Can I trust the arch itself?","gold":["arch"],"rule":"named region"}
+{"id":"q06","question":"Is the area behind the arch reliable?","gold":["back"],"rule":"named region"}
+{"id":"q07","question":"Which part of the scene is reconstructed best?","gold":["arch"],"rule":"overall best: most photos, lowest error, lowest weak share"}
+{"id":"q08","question":"How does the left side of the arch compare with the right side?","gold":["left","right"],"rule":"named regions"}
+{"id":"q09","question":"Is the paved area in front of the arch good enough to take measurements from?","gold":["front"],"rule":"named region"}
+{"id":"q10","question":"Where do the held-out test photos match the reconstruction best?","gold":["surroundings"],"rule":"highest heldout_psnr_mean"}
+{"id":"q11","question":"Next to the arch (left, right, front or back), which side has the most weakly observed points?","gold":["right"],"rule":"highest weak_share among left/right/front/back"}
+{"id":"q12","question":"Are the trees above the arch trustworthy?","gold":["canopy"],"rule":"named region"}
