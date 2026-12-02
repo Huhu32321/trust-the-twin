@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='9' width='3' height='5' fill='%23fbd2a8'/%3E%3Crect x='6.5' y='5' width='3' height='9' fill='%23f08a3c'/%3E%3Crect x='11' y='2' width='3' height='12' fill='%23a3440c'/%3E%3C/svg%3E" />
+    <title>Trust the Twin</title>
+    <meta name="description" content="Reconstruction quality shown in place on a 3D Gaussian-splat digital twin, next to a conventional 2D chart." />
+    <link rel="stylesheet" href="./core/ui-kit/theme.css" />
+    <link rel="stylesheet" href="./src/app.css" />
+  </head>
+  <body translate="no">
+    <div id="view"></div>
+    <div id="loading">Loading the reconstruction (29 MB)…</div>
+    <div id="legend"></div>
+    <aside id="panel">
+      <header>
+        <h1>Trust the Twin</h1>
+        <p class="sub">Where can this digital twin be trusted? The reconstruction's own quality data, shown where it applies.</p>
+      </header>
+      <div class="tabs" role="tablist">
+        <button data-tab="situated" class="on" role="tab">In the scene</button>
+        <button data-tab="chart" role="tab">2D chart</button>
+      </div>
+      <section id="situated">
+        <h2>Layers</h2>
+        <label class="layer"><input type="checkbox" id="lyHeat" checked /> <span><b>(a) Quality heatmap</b> on the sparse points</span></label>
+        <div class="sub-opt">
+          Colour by
+          <select id="metric">
+            <option value="photos">photos that see it (coverage)</option>
+            <option value="track">photos each point was matched in</option>
+            <option value="error">reprojection error</option>
+          </select>
+        </div>
+        <label class="layer"><input type="checkbox" id="lyCams" /> <span><b>(b) Cameras</b>: training photos (grey) and held-out photos coloured by PSNR</span></label>
+        <label class="layer"><input type="checkbox" id="lyProb" checked /> <span><b>(c) Problem areas</b>: weakly observed and seen by a poorly reproduced held-out photo</span></label>
+        <label class="layer"><input type="checkbox" id="lySplat" checked /> <span>Show the reconstruction</span></label>
+      </section>
+      <section id="chart" hidden>
+        <h2>Held-out photos, PSNR</h2>
+        <p class="small muted">The usual way to report quality: one number per held-out photo. Click a bar to see the photo.</p>
+        <div id="bars"></div>
+      </section>
+      <div id="detail" hidden></div>
+      <section class="qa">
+        <h2>Ask</h2>
+        <form id="qaForm" autocomplete="off">
+          <input id="q" placeholder="e.g. Where should I take more photos first?" />
+          <button class="primary">Ask</button>
+        </form>
+        <div id="chips"></div>
+        <div id="answer" hidden></div>
+      </section>
+      <footer class="small muted">
+        Scene: 3D Gaussian splat of St. Audoen's Park, Dublin, from 147 own photos (19 held out). Held-out mean PSNR <span id="psnr"></span> dB.
+        <a href="https://github.com/Huhu32321/trust-the-twin">Code</a>
+      </footer>
+    </aside>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

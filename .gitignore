@@ -14,3 +14,5 @@ eval/run*.log
 public/scene/*.splat.tmp
 eval/pilot/out/
 eval/pilot/rec/
+# the recorded answers are published
+!public/recordings/

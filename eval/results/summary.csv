@@ -1,0 +1,9 @@
+condition,metric,mean,min,max,runs,cases,valid,invalid
+constrained,region_ok,0.5833,0.5833,0.5833,3,12,36,0
+constrained,first_ok,1.0000,1.0000,1.0000,3,12,36,0
+constrained,numbers_ok,1.0000,1.0000,1.0000,3,12,36,0
+constrained,bad_numbers,0.0000,0.0000,0.0000,3,12,36,0
+free,region_ok,0.4444,0.4167,0.5000,3,12,36,0
+free,first_ok,1.0000,1.0000,1.0000,3,12,36,0
+free,numbers_ok,0.7778,0.6667,0.8333,3,12,36,0
+free,bad_numbers,0.2778,0.1667,0.4167,3,12,36,0

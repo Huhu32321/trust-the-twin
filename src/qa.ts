@@ -25,6 +25,9 @@ export interface Region {
 }
 export type QaMode = "constrained" | "free";
 
+/** Suggested questions on the page (recorded for the online version by tools/record-qa.ts). */
+export const CHIPS = ["Where should I take more photos first?", "Can I trust the arch itself?", "Which side of the arch is weakest?", "Are the trees above the arch trustworthy?"];
+
 export const ConstrainedReply = z.object({
   regions: z.array(z.string()).describe("ids of the regions the answer is about, most relevant first"),
   aspect: z.enum(["coverage", "geometry", "appearance", "overall"]).describe("what the question is about"),
