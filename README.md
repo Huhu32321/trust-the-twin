@@ -4,9 +4,7 @@ A 3D Gaussian-splat digital twin looks equally convincing everywhere, but it is 
 
 **[Open it online](https://huhu32321.github.io/trust-the-twin/)** (questions: the suggested ones are recorded; run it locally to ask your own).
 
-![Quality heatmap, cameras and problem markers in the reconstruction; the worst held-out photo opened on the right](docs/situated.jpg)
-
-<!-- GIF goes here (≤ 8 MB), recorded with ?demo=1 -->
+![Coverage heatmap, problem areas, a held-out photo, a question and the 2D chart](docs/demo.gif)
 
 ## Why
 
